@@ -48,6 +48,7 @@ None.
   look before it goes live.
 
 ## Log
+- 2026-12-07: Map data refreshed. CDC weekly through week 47 (2026-11-28 week), Johns Hopkins county measles through 2026-12-04. 2026 measles 5,073 -> 6,267; whooping cough 12,328 -> 13,084. Census ACS 2025 added. Vaccination files unchanged. Tie-out passes. Coverage check fixed for a year with no population yet. Post text and charts still say through November 7 (not changed).
 - 2026-11-12: Step 4 confirmed; Eric sent all 14 outreach emails. Both posts complete.
 - 2026-11-12: 4a confirmed (14 of 22). 4b: 14 tailored Gmail drafts saved, none sent; 4 have no recipient.
 - 2026-11-12: Step 3 (social) confirmed. Process now has Step 3 and Step 4; Step 4a (outreach list) opened.

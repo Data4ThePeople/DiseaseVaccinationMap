@@ -35,7 +35,7 @@ if __name__ == "__main__":
         x = c[c.disease == d]
         for y in years:
             g = x[x.year == y]
-            row = {"disease": d, "year": y, "areas": len(g), "pop_share": round(g["pop"].sum() / us[y] * 100, 1) if len(g) else 0.0,
+            row = {"disease": d, "year": y, "areas": len(g), "pop_share": (round(g["pop"].sum() / us[y] * 100, 1) if len(g) else 0.0) if y in us.index else None,   # no population yet for the current year
                    "flagged": int(g.check.sum())}
             row.update(g.kind.value_counts().to_dict())
             rows.append(row)

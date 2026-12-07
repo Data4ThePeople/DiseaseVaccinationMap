@@ -189,7 +189,7 @@ From `early_readings.csv` (typed from the Public Health Service tables). Alaska 
 | mumps CA 2025 | 53 | 53 | ok |
 
 
-2026 year to date through week 44: 255 state-disease cells compared, 0 differences.
+2026 year to date through week 47: 255 state-disease cells compared, 0 differences.
 
 | 2026 rates use 2025 population (all states) | 0 | 0 | ok |
 

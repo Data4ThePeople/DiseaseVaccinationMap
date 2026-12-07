@@ -37,15 +37,15 @@ NY      -1.0   4.2   14.4           240.6
 U.S. whooping cough cases 2023, 2024: 7063 43321
 
 == 4. Counties: kindergarten MMR (Johns Hopkins) and measles cases (Johns Hopkins tracker)
-tracker data through 2026-09-25
+tracker data through 2026-12-04
 Mohave, AZ         MMR by school year ending: {2018: 92.1, 2019: 88.4, 2020: 90.3, 2021: 87.1, 2022: 84.3, 2023: 82.8, 2024: 76.0, 2025: 78.4} | measles 2025: 216 2026: 69
 Washington, UT     MMR by school year ending: {2018: nan, 2019: 88.5, 2020: 88.7, 2021: 89.1, 2022: 85.5, 2023: 82.8, 2024: 82.6, 2025: 79.2} | measles 2025: 0 2026: 0
 Spartanburg, SC    MMR by school year ending: {2018: nan, 2019: nan, 2020: 95.1, 2021: 95.1, 2022: 93.9, 2023: 92.7, 2024: 91.2, 2025: 90.0} | measles 2025: 330 2026: 610
 Gaines, TX         MMR by school year ending: {2018: nan, 2019: nan, 2020: 80.4, 2021: 80.8, 2022: 82.9, 2023: 82.8, 2024: 82.0, 2025: 77.3} | measles 2025: 414 2026: 0
-Lancaster, PA      MMR by school year ending: {2018: 95.5, 2019: 94.7, 2020: 94.3, 2021: 93.6, 2022: 93.4, 2023: 91.0, 2024: 90.5, 2025: 88.5} | measles 2025: 1 2026: 359
+Lancaster, PA      MMR by school year ending: {2018: 95.5, 2019: 94.7, 2020: 94.3, 2021: 93.6, 2022: 93.4, 2023: 91.0, 2024: 90.5, 2025: 88.5} | measles 2025: 1 2026: 624
 Collier, FL        MMR by school year ending: {2018: 93.8, 2019: 92.8, 2020: 92.8, 2021: 93.1, 2022: 90.1, 2023: 88.1, 2024: 85.9, 2025: 86.3} | measles 2025: 0 2026: 99
 Clark, WA          MMR by school year ending: {2018: nan, 2019: nan, 2020: 92.1, 2021: 93.7, 2022: 92.8, 2023: 90.8, 2024: 89.9, 2025: 86.8} | measles 2025: 0 2026: 21
-Hennepin, MN       MMR by school year ending: {2018: 90.4, 2019: 91.4, 2020: 91.3, 2021: 88.6, 2022: 88.3, 2023: 85.9, 2024: 84.1, 2025: 84.4} | measles 2025: 2 2026: 0
+Hennepin, MN       MMR by school year ending: {2018: 90.4, 2019: 91.4, 2020: 91.3, 2021: 88.6, 2022: 88.3, 2023: 85.9, 2024: 84.1, 2025: 84.4} | measles 2025: 2 2026: 4
 Oconto, WI         MMR by school year ending: {2018: nan, 2019: 90.0, 2020: 84.0, 2021: 84.0, 2022: 89.0, 2023: 90.0, 2024: 89.0, 2025: 83.0} | measles 2025: 36 2026: 0
 
 == 5. Measles counts by state, outbreak years
