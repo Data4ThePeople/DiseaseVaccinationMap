@@ -4,19 +4,19 @@ subtitle: A free, interactive map of reported cases of measles, whooping cough, 
 slug: disease-vaccination-viz
 date: 2026-11-12
 time: 06:30:00-05:00
-updated: 2026-11-12
+updated: 2026-12-07
 prismic_id: avUARxEAAC4AX6y7
 section: Visualization
 author: Liam Aranda-Michel
 author_url: https://www.data4thepeople.com/authors/liam-aranda-michel
 hero: images/disease-vaccination-viz-hero-1680x1080.png
-hero_alt: Tile map of the United States on a dark background, one square per state, each split corner to corner. Top-left half: share of kindergartners with the measles vaccine, 2025-26 (green 95% or more, amber 90 to 94.9%, red under 90%). Bottom-right half: 2026 measles cases per 100,000 residents through November 7 (red over 1, amber 0.1 to 1, green under 0.1). Text: Measles and vaccination, state by state. 5,073 cases. 38 states, plus DC, below 95%. Data 4 The People.
+hero_alt: Tile map of the United States on a dark background, one square per state, each split corner to corner. Top-left half: share of kindergartners with the measles vaccine, 2025-26 (green 95% or more, amber 90 to 94.9%, red under 90%). Bottom-right half: 2026 measles cases per 100,000 residents through November 28 (red over 1, amber 0.1 to 1, green under 0.1). Text: Measles and vaccination, state by state. 6,267 cases. 38 states, plus DC, below 95%. Data 4 The People.
 meta_title: "Measles Cases and Vaccination by State: Map, 1920-2026"
 description: "Free interactive map of kindergarten vaccination rates and measles, whooping cough, mumps, hepatitis A and polio cases in every state, 1920 to 2026."
 keywords: measles cases by state 2026, measles cases vs vaccination rates by state, do vaccination rates affect measles outbreaks, states with lowest MMR vaccination rates, kindergarten vaccination rates by state, measles cases by year in the US, measles cases by county 2026, history of measles in the United States
 schema_type: dataset
 dataset_name: Reported cases of measles, whooping cough, hepatitis A, mumps and polio, and kindergarten vaccination coverage, U.S. states and DC, 1920 to 2026
-dataset_description: "Reported cases by state and year from the U.S. Public Health Service yearly tables (1920 to 1955), CDC's annual notifiable disease tables (1956 to 2023) and CDC's weekly NNDSS tables (2024 to 2026, with 2026 through November 7 and provisional), with Project Tycho for Alaska and Hawaii before statehood; rates per 100,000 residents from Census Bureau population; kindergarten vaccination coverage from CDC SchoolVaxView (2009-10 school year on); toddler coverage from the National Immunization Survey; county MMR coverage and county measles cases from Johns Hopkins University. Values not published by the source are left blank."
+dataset_description: "Reported cases by state and year from the U.S. Public Health Service yearly tables (1920 to 1955), CDC's annual notifiable disease tables (1956 to 2023) and CDC's weekly NNDSS tables (2024 to 2026, with 2026 through November 28 and provisional), with Project Tycho for Alaska and Hawaii before statehood; rates per 100,000 residents from Census Bureau population; kindergarten vaccination coverage from CDC SchoolVaxView (2009-10 school year on); toddler coverage from the National Immunization Survey; county MMR coverage and county measles cases from Johns Hopkins University. Values not published by the source are left blank."
 temporal: 1920/2026
 spatial: United States
 measured: Reported cases|count; Cases per 100,000 residents|rate; Kindergartners with the required vaccine doses|percent; Toddler vaccination coverage|percent; County kindergarten MMR coverage|percent; County measles cases|count
@@ -38,7 +38,7 @@ dividers: false
 
 # Infectious Disease and Vaccination, State by State: An Interactive Map, 1920 to 2026
 
-<iframe src="https://data4thepeople.github.io/DiseaseVaccinationMap/?v=20261112a#embed=1" width="100%" height="1380" loading="lazy" style="border:0" title="Infectious disease and vaccination, state by state: interactive map, 1920 to 2026"></iframe>
+<iframe src="https://data4thepeople.github.io/DiseaseVaccinationMap/?v=20261207a#embed=1" width="100%" height="1380" loading="lazy" style="border:0" title="Infectious disease and vaccination, state by state: interactive map, 1920 to 2026"></iframe>
 
 ::: spacer 40px
 
@@ -58,12 +58,12 @@ I mean really, pause and think about it. Our attention spans are commodified and
 
 In 1998, Andrew Wakefield published a paper that suggested a link between the MMR vaccine and developmental regression in children. The journal retracted it in 2010, and the same year he was struck off the U.K. medical register. However, his claim outlived the paper. Self-styled truth-tellers have since flooded the internet with every wild reason you can think of to keep a child from modern, evidence-based medicine (essential oils, anyone?).
 
-Over the same years, diseases we had all but eliminated have returned. The share of U.S. kindergartners with the measles vaccine fell from 95.2% in the 2019-20 school year to 92.4% in 2025-26. In 2026, through November 7, states reported 5,073 measles cases, the most in any year since 1991. In 2022, New York reported a case of paralytic polio.
+Over the same years, diseases we had all but eliminated have returned. The share of U.S. kindergartners with the measles vaccine fell from 95.2% in the 2019-20 school year to 92.4% in 2025-26. In 2026, through November 28, states reported 6,267 measles cases, the most in any year since 1991. In 2022, New York reported a case of paralytic polio.
 
 Here, we introduce an open-source tool to track this. The map shows reported cases of measles, whooping cough, hepatitis A, mumps and polio in every state and DC, from as early as 1920 through 2026, and from the 2009-10 school year on, the share of kindergartners with each vaccine. You can pick one disease at a time, move through the years, and open any state to see its counties and its own history. The map uses each publisher's numbers as published and leaves a blank where a source has no number; we do not fill in or estimate any missing value. It is free to use and needs no sign-in, and the data and code are on [GitHub](https://github.com/Data4ThePeople/DiseaseVaccinationMap).
 
 ::: blurb Read this first
-These are reported cases, not all cases. Many people who got sick were never counted, and the rules for what to report changed many times over the century. The green, amber and red levels for case rates were set for this map and are not official levels; the same levels are used for every disease. Kindergarten vaccination measures one age group in one school year. It is not a measure of immunity in the whole population. 2026 is not over: it runs through November 7, its counts are provisional, and its rates use 2025 population.
+These are reported cases, not all cases. Many people who got sick were never counted, and the rules for what to report changed many times over the century. The green, amber and red levels for case rates were set for this map and are not official levels; the same levels are used for every disease. Kindergarten vaccination measures one age group in one school year. It is not a measure of immunity in the whole population. 2026 is not over: it runs through November 28, its counts are provisional, and its rates use 2025 population.
 :::
 
 ::: spacer
@@ -96,9 +96,9 @@ For one argument about what these numbers mean, read [Michael S. Kinch](https://
 
 ### What it shows right now
 
-In 2026, through November 7, states reported 5,073 measles cases, or 1.48 per 100,000 residents. That is 150% more than in all of 2025 (2,026 cases) and the most in any year since 1991. The 2026 count is provisional. Fourteen states were above 1 case per 100,000 residents, led by Utah (15.03), South Carolina (12.32) and Pennsylvania (11.30).
+In 2026, through November 28, states reported 6,267 measles cases, or 1.83 per 100,000 residents. That is 209% more than in all of 2025 (2,026 cases) and the most in any year since 1991. The 2026 count is provisional. Fifteen states were above 1 case per 100,000 residents, led by Wisconsin (15.37), Utah (15.03) and Pennsylvania (12.78).
 
-The Johns Hopkins measles tracking team, which counts from different reports than CDC, shows the most 2026 cases, through November 6, in Spartanburg County, South Carolina (610 cases), Lancaster County, Pennsylvania (508), and Mifflin County, Pennsylvania (205). Spartanburg also had 330 cases in 2025.
+The Johns Hopkins measles tracking team, which counts from different reports than CDC, shows the most 2026 cases, through December 4, in Lancaster County, Pennsylvania (624 cases), Spartanburg County, South Carolina (610), and Grant County, Wisconsin (251). Spartanburg also had 330 cases in 2025.
 
 In the 2025-26 school year, in 38 states and DC, fewer than 95% of kindergartners had the measles vaccine (MMR), and in 18 states, fewer than 90%. Kansas and Montana had no figure. Idaho was lowest, at 75.2%. The national figure was 92.4%, down from 95.2% in the 2019-20 school year.
 
@@ -118,7 +118,7 @@ Every chart we publish should be something you can check, question and rebuild y
 
 **Summary of Notifiable Diseases and annual tables, CDC.** Yearly counts by state from 1956 to 2023: measles, whooping cough and paralytic polio from 1956, hepatitis A from 1966, mumps from 1968. Paralytic polio counts are as first printed; CDC later revised some yearly totals.
 
-**National Notifiable Diseases Surveillance System weekly tables, CDC.** Counts for 2024 (as counted a year later), 2025 and 2026. The 2025 and 2026 counts are provisional, and 2026 runs through November 7.
+**National Notifiable Diseases Surveillance System weekly tables, CDC.** Counts for 2024 (as counted a year later), 2025 and 2026. The 2025 and 2026 counts are provisional, and 2026 runs through November 28.
 
 **Project Tycho, University of Pittsburgh.** Weekly reports for Alaska through 1958 and Hawaii through 1959, before they became states.
 
@@ -177,15 +177,15 @@ The code, the data and the full method are at [github.com/Data4ThePeople/Disease
 
 ### How many measles cases have there been in the U.S. in 2026?
 
-States reported 5,073 measles cases to CDC in 2026 through November 7, or 1.48 per 100,000 residents. That is the most in any year since 1991. The count is provisional, and final counts are usually higher.
+States reported 6,267 measles cases to CDC in 2026 through November 28, or 1.83 per 100,000 residents. That is the most in any year since 1991. The count is provisional, and final counts are usually higher.
 
 ### Do states with lower vaccination rates have more measles?
 
-This map puts vaccination and cases side by side. It does not test whether one causes the other, and many other things affect where measles spreads. In 2026, through November 7, 13 of the 38 states and DC where fewer than 95% of kindergartners had the measles vaccine reported more than 1 measles case per 100,000 residents. Of the 10 states at 95% or more, one did: New York. CDC says one dose of the MMR vaccine is 93% effective against measles and two doses are 97% effective.
+This map puts vaccination and cases side by side. It does not test whether one causes the other, and many other things affect where measles spreads. In 2026, through November 28, 14 of the 38 states and DC where fewer than 95% of kindergartners had the measles vaccine reported more than 1 measles case per 100,000 residents. Of the 10 states at 95% or more, one did: New York. CDC says one dose of the MMR vaccine is 93% effective against measles and two doses are 97% effective.
 
 ### Which states have the highest measles rates in 2026?
 
-Through November 7, Utah (15.03 cases per 100,000 residents), South Carolina (12.32) and Pennsylvania (11.30).
+Through November 28, Wisconsin (15.37 cases per 100,000 residents), Utah (15.03) and Pennsylvania (12.78).
 
 ### Can I see measles cases by county?
 
@@ -193,7 +193,7 @@ Yes, for 2025 and 2026. Click a state to see a circle on each county with confir
 
 ### Which counties have the most measles cases in 2026?
 
-Through November 6, the Johns Hopkins measles tracking team counts the most cases in Spartanburg County, South Carolina (610), Lancaster County, Pennsylvania (508), Mifflin County, Pennsylvania (205), Grant County, Wisconsin (137) and Hudspeth County, Texas (136). Its counts come from different reports than CDC's, so its totals differ.
+Through December 4, the Johns Hopkins measles tracking team counts the most cases in Lancaster County, Pennsylvania (624), Spartanburg County, South Carolina (610), Grant County, Wisconsin (251), Mifflin County, Pennsylvania (212) and Todd County, Minnesota (211). Its counts come from different reports than CDC's, so its totals differ.
 
 ### What share of kindergartners have the measles vaccine?
 

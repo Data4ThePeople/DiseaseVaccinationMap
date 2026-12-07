@@ -56,3 +56,32 @@ Attach: `social/map-measles-2010-2026.gif`
 ```
 https://www.data4thepeople.com/p/disease-vaccination-viz
 ```
+
+
+## LinkedIn: data update, December 7, 2026
+
+Post (835 characters):
+
+```
+We refreshed our measles map with three more weeks of data.
+
+On Nov. 7, states had reported 5,073 measles cases to CDC in 2026. Through Nov. 28, the count is 6,267. That is 209% more than in all of 2025 and the most in any year since 1991.
+
+What changed:
+
+Wisconsin now has the highest measles rate of any state, 15.37 cases per 100,000 residents. Utah (15.03) and Pennsylvania (12.78) are next.
+
+Fifteen states are now above 1 case per 100,000 residents.
+
+Lancaster County, Pennsylvania, now has the most 2026 cases of any county in the Johns Hopkins tracker (624), just ahead of Spartanburg County, South Carolina (610). Grant County, Wisconsin, is third (251).
+
+The 2026 counts are provisional, and final counts are usually higher.
+
+See your state and county on the free map: https://www.data4thepeople.com/p/disease-vaccination-viz
+```
+
+Optional first comment (216 characters):
+
+```
+LinkedIn suppresses posts with external links. Let's fight back against this with likes and comments to get Data 4 The People's work on more people's feeds. If you appreciate our work, please like or comment. Thanks!
+```
