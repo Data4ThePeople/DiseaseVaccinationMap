@@ -4,13 +4,13 @@ subtitle: "Utah’s outbreak was foreshadowed in public data for a decade. The p
 slug: measles-public-data-warning
 date: 2026-11-12
 time: 06:30:00-05:00
-updated: 2026-12-07
+updated: 2026-11-12
 prismic_id: avUTphEAACcAX8fh
 section: Data 4 Thought
 author: Michael S. Kinch
 author_url: https://www.data4thepeople.com/authors/michael-kinch
 hero: images/measles-public-data-warning-hero-1680x1080.png
-hero_alt: Chart on a dark background titled Utah fell below 95% a decade before its measles outbreak. A line shows the share of Utah kindergartners with the measles vaccine each school year: 98.5% in 2014, 94.0% in 2015, then lower most years to 87.2% in 2026, against a dashed 95% target line. Bars below show Utah measles cases: near zero from 2010 to 2024, then 178 in 2025 and 532 in 2026 through November 28. Data 4 The People, from CDC.
+hero_alt: Chart on a dark background titled Utah fell below 95% a decade before its measles outbreak. A line shows the share of Utah kindergartners with the measles vaccine each school year: 98.5% in 2014, 94.0% in 2015, then lower most years to 87.2% in 2026, against a dashed 95% target line. Bars below show Utah measles cases: near zero from 2010 to 2024, then 178 in 2025 and 532 in 2026 through November 7. Data 4 The People, from CDC.
 meta_title: "Utah's Measles Outbreak Was in the Data a Decade Early"
 description: "Utah fell below 95% kindergarten measles vaccination in 2015. A decade later it has the highest measles rate in the U.S. Why public health missed the warning."
 keywords: Utah measles outbreak 2026, Utah kindergarten vaccination rate, why are measles cases rising, US measles elimination status, measles vaccination rate warning signs, vaccine exemption rates by state, measles cases by county 2026, public health data and vaccine hesitancy
@@ -25,15 +25,15 @@ dividers: false
 
 By 2015, the share of Utah kindergartners vaccinated against measles had slipped below 95 percent, the level of immunity needed to stop the virus from spreading.  No alarm sounded.  The figure appeared, as such figures do every year, in a state report and a federal data table.  Then it slipped a little further the next year, and the year after that.
 
-A decade later, Utah has the highest measles rate in the country, in the worst U.S. measles epidemic in more than three decades.  Since June 2025, the state has recorded more than 700 cases. Nationally, states had reported 6,267 measles cases to the Centers for Disease Control and Prevention in 2026 as of Nov. 28, 209 percent more than the total for 2025.  This week, a [Pan American Health Organization](https://www.paho.org/en/news/2-3-2026-update-review-measles-elimination-status) commission is meeting to review whether the U.S. still meets the criteria for measles elimination, a status it earned in 2000. A decision is expected within days.
+A decade later, Utah has the highest measles rate in the country, in the worst U.S. measles epidemic in more than three decades.  Since June 2025, the state has recorded more than 700 cases. Nationally, states had reported 5,073 measles cases to the Centers for Disease Control and Prevention in 2026 as of Nov. 7, 150 percent more than the total for 2025.  This week, a [Pan American Health Organization](https://www.paho.org/en/news/2-3-2026-update-review-measles-elimination-status) commission is meeting to review whether the U.S. still meets the criteria for measles elimination, a status it earned in 2000. A decision is expected within days.
 
 It is tempting to treat this as a story about misinformation alone.  But it is also a story about a failure inside public health. This is not a failure of evidence, but of communication. The warning was public all along. Almost no one in a position to act on it saw it.
 
 In a grim sense, measles is the most legible of infectious diseases.  In a population with no immunity, one infected person passes the virus to [12 to 18 others](https://doi.org/10.1016/S1473-3099%2817%2930307-9), on average.  Because the virus is so efficient, a community’s vaccination record is close to a forecast.  Each school year in which fewer than 95 percent of entering kindergartners are vaccinated adds another cohort of susceptible children.  Older, better-protected cohorts mask the deficit for a while.  But unvaccinated children cluster in particular schools, congregations and neighborhoods, and within those clusters immunity can sink far below what a statewide average suggests.  When the virus finally arrives, often with a single traveler, it finds the gaps.
 
-![Twelve county maps in pairs, 2025 and 2026, for Pennsylvania, Wisconsin, South Carolina, Utah, Ohio and New York. Counties are lightly shaded by the share of kindergartners with two MMR doses. Dark red circles sized by measles cases per county grow sharply from 2025 to 2026: Pennsylvania 16 to 1,805, Wisconsin 36 to 1,463, South Carolina 333 to 672, Utah 197 to 528, Ohio 45 to 458, New York 48 to 352. Data 4 The People, from Johns Hopkins University.](images/02-six-states-2025-2026.png)
+![Twelve county maps in pairs, 2025 and 2026, for Pennsylvania, South Carolina, Utah, Wisconsin, Ohio and New York. Counties are lightly shaded by the share of kindergartners with two MMR doses. Dark red circles sized by measles cases per county grow sharply from 2025 to 2026: Pennsylvania 16 to 1,489, South Carolina 333 to 671, Utah 197 to 528, Wisconsin 36 to 466, Ohio 45 to 310, New York 48 to 218. Data 4 The People, from Johns Hopkins University.](images/02-six-states-2025-2026.png)
 
-*Measles cases by county in the six states with the most 2026 cases, 2025 and 2026. Counties are shaded by their latest kindergarten MMR rate, 2024-25. Utah reports most cases by health district, so each district is one circle. Source: Johns Hopkins University; 2026 runs through December 4.*
+*Measles cases by county in the six states with the most 2026 cases, 2025 and 2026. Counties are shaded by their latest kindergarten MMR rate, 2024-25. Utah reports most cases by health district, so each district is one circle. Source: Johns Hopkins University; 2026 runs through November 6.*
 
 By the 2025-26 school year, only 87.2 percent of Utah kindergartners had received their measles, mumps and rubella vaccines, and 12.2 percent held nonmedical exemptions. In Washington County, in Utah's southwest corner, 79.2 percent were vaccinated in 2024-25. Idaho is further along the same path, with 75.2 percent coverage and 17 percent of kindergartners exempted for nonmedical reasons.
 
@@ -43,9 +43,9 @@ That gap prompted our project.  [Liam Aranda-Michel](https://www.data4thepeople.
 
 Nothing on the map will surprise an epidemiologist.   The heavy toll of the early 20th century, the steep collapse in cases after vaccines arrived, and the recent erosion of coverage are all well documented. What is different is who can see it.  A local reporter can pull up her own state and compare it with Utah a decade ago.  A parent can see what measles meant for their grandparents’ generation without taking anyone’s word for it.
 
-![Bar chart of reported measles cases in the U.S. each year from 1920 to 2026 on a log scale. Cases run between about 150,000 and 894,134 a year until the measles vaccine is licensed in 1963, then fall to a few hundred or fewer by the late 1990s, with a low of 12 in 2020. They rise to 2,026 in 2025 and 6,267 in 2026 through November 28, the most since 1991. Data 4 The People, from the U.S. Public Health Service and CDC.](images/03-us-measles-century.png)
+![Bar chart of reported measles cases in the U.S. each year from 1920 to 2026 on a log scale. Cases run between about 150,000 and 894,134 a year until the measles vaccine is licensed in 1963, then fall to a few hundred or fewer by the late 1990s, with a low of 12 in 2020. They rise to 2,026 in 2025 and 5,073 in 2026 through November 7, the most since 1991. Data 4 The People, from the U.S. Public Health Service and CDC.](images/03-us-measles-century.png)
 
-*Reported measles cases in the U.S. each year, 1920 to 2026, on a log scale. The measles vaccine was licensed in 1963. Sources: U.S. Public Health Service and CDC disease tables, Project Tycho; 2026 runs through November 28 and is provisional.*
+*Reported measles cases in the U.S. each year, 1920 to 2026, on a log scale. The measles vaccine was licensed in 1963. Sources: U.S. Public Health Service and CDC disease tables, Project Tycho; 2026 runs through November 7 and is provisional.*
 
 That kind of access matters most locally, where trust is highest.  Americans [consistently report more trust](https://www.kff.org/public-opinion/kff-polling-on-health-information-and-trust/) in their own doctors than in national institutions.  Physicians are best placed to communicate messages of an abstract threshold nature. 
 
