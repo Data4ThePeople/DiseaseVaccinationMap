@@ -37,17 +37,8 @@ None.
 
 - **PAHO decision on U.S. measles elimination** (expected the week of November 16, 2026). When it comes, update the PAHO sentence in Mike's essay.
 
-- **Weekly automated data refresh** (Eric, November 11, 2026). Fetch every
-  updating source each week, rebuild, run the tie-out script, and push only if
-  it passes: CDC NNDSS weekly tables (`x9gk-5huc`, updated weekly), Johns
-  Hopkins measles tracker (updated Fridays), CDC kindergarten coverage
-  (`ijqb-a7ye`, yearly) and NIS-Child (`fhky-rtsk`, yearly), Johns Hopkins
-  county MMR (irregular). The "through" dates on the page come from the data,
-  so they move on their own. Open questions: where it runs (a GitHub Action in
-  the repo is the likely fit) and whether a new CDC year-end needs a person to
-  look before it goes live.
-
 ## Log
+- 2026-12-07: Weekly automated refresh set up: .github/workflows/weekly-refresh.yml runs scripts/weekly_refresh.py Saturdays 15:00 UTC; pushes and redeploys Pages only if the tie-out passes; stops and opens a GitHub issue on any failure or when CDC data reaches a new year (needs a person). Findings page not rebuilt weekly.
 - 2026-12-07: Viz post: GitHub link text now "our public GitHub repository" (Eric OK'd); re-pushed to Prismic Migration Release with data through Nov 28.
 - 2026-12-07: Eric: leave Kinch's essay as is, update only the viz post. Essay files and its Prismic draft restored to the Nov 12 version.
 - 2026-12-07: Post figures updated to the Dec 7 refresh (both posts, viz schema, updated date, iframe v=20261207a); charts and viz hero rebuilt. Essay re-pushed to Migration Release. Viz post push blocked by new Prismic lint (long link text, line 170); asked Eric. Flagged: Wisconsin (15.37) now passes Utah (15.03), so the essay's "Utah has the highest measles rate" is out of date. LinkedIn update post in SOCIAL.md.

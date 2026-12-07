@@ -105,6 +105,13 @@ map shapes, then two quick steps):
 python scripts/run_all.py --quick
 ```
 
+The map's data refreshes itself each Saturday. A GitHub Action
+(`.github/workflows/weekly-refresh.yml`) runs `python scripts/weekly_refresh.py`, which downloads
+the sources that keep changing again (CDC weekly cases, the Johns Hopkins measles tracker, and the
+CDC and Johns Hopkins vaccination files), rebuilds the map and runs the tie-out. It pushes only when
+the tie-out passes. When it stops, it opens an issue in this repo. It also stops when CDC's weekly
+data reaches a new year, so a person can check the new year before it goes live.
+
 After a change to `viz/template.html`, `python scripts/09_build_viz.py` alone
 is enough.
 

@@ -1,0 +1,67 @@
+# Weekly data refresh. Downloads the sources that keep changing (CDC weekly cases, the Johns Hopkins
+# measles tracker, CDC and Johns Hopkins vaccination files), rebuilds the map and runs the tie-out
+# (scripts/weekly_refresh.py). It commits and pushes only when that script passes, then publishes
+# the page. When it stops (a failed step, a tie-out mismatch, or CDC data reaching a new year), nothing
+# is pushed and an issue is opened in this repo.
+name: weekly-refresh
+on:
+  schedule:
+    - cron: "0 15 * * 6"   # Saturdays, 15:00 UTC: after the Johns Hopkins Friday update and CDC's weekly tables
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+  issues: write
+concurrency:
+  group: weekly-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # pinned so the written files format the same way from week to week
+      - run: pip install pandas==2.3.3 numpy==2.0.2
+      # fixed sources the build and tie-out read; downloaded once, then kept between runs
+      - uses: actions/cache@v4
+        with:
+          path: |
+            data/raw/tycho
+            data/raw/bea
+            data/raw/geo
+          key: fixed-sources-v1
+      - name: Refresh, rebuild and tie out
+        run: python scripts/weekly_refresh.py
+      - name: Commit and push if anything changed
+        id: push
+        run: |
+          git add data viz dist
+          if git diff --cached --quiet; then
+            echo "No new data this week."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          week=$(python -c "import json;m=json.load(open('data/cdc_recent_meta.json'));print(f\"week {m['week']} of {m['year']}\")")
+          jhu=$(python -c "import json;print(json.load(open('data/county_measles_meta.json'))['through'])")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Weekly data refresh: CDC through ${week}, Johns Hopkins measles through ${jhu}; tie-out passes"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      # a push made by this workflow does not start other workflows on its own, so start the Pages deploy
+      - name: Publish the page
+        if: steps.push.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main
+      - name: Open an issue when the refresh stops
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Weekly data refresh stopped ($(date -u +%Y-%m-%d))" \
+            --body "The weekly refresh did not push. Nothing on the map changed. See the run log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
