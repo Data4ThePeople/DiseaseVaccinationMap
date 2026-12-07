@@ -167,7 +167,7 @@ These are the main limits. The full list is in [DATASETS.md](https://github.com/
 
 ::: spacer 5px
 
-The code, the data and the full method are at [github.com/Data4ThePeople/DiseaseVaccinationMap](https://github.com/Data4ThePeople/DiseaseVaccinationMap). Every step is in the scripts, in order. If you get a different number from us, tell us, and we will look.
+The code, the data and the full method are at [our public GitHub repository](https://github.com/Data4ThePeople/DiseaseVaccinationMap). Every step is in the scripts, in order. If you get a different number from us, tell us, and we will look.
 
 ::: divider
 

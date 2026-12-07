@@ -48,6 +48,7 @@ None.
   look before it goes live.
 
 ## Log
+- 2026-12-07: Viz post: GitHub link text now "our public GitHub repository" (Eric OK'd); re-pushed to Prismic Migration Release with data through Nov 28.
 - 2026-12-07: Eric: leave Kinch's essay as is, update only the viz post. Essay files and its Prismic draft restored to the Nov 12 version.
 - 2026-12-07: Post figures updated to the Dec 7 refresh (both posts, viz schema, updated date, iframe v=20261207a); charts and viz hero rebuilt. Essay re-pushed to Migration Release. Viz post push blocked by new Prismic lint (long link text, line 170); asked Eric. Flagged: Wisconsin (15.37) now passes Utah (15.03), so the essay's "Utah has the highest measles rate" is out of date. LinkedIn update post in SOCIAL.md.
 - 2026-12-07: Map data refreshed. CDC weekly through week 47 (2026-11-28 week), Johns Hopkins county measles through 2026-12-04. 2026 measles 5,073 -> 6,267; whooping cough 12,328 -> 13,084. Census ACS 2025 added. Vaccination files unchanged. Tie-out passes. Coverage check fixed for a year with no population yet. Post text and charts still say through November 7 (not changed).
