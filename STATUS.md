@@ -38,6 +38,7 @@ None.
 - **PAHO decision on U.S. measles elimination** (expected the week of November 16, 2026). When it comes, update the PAHO sentence in Mike's essay.
 
 ## Log
+- 2026-12-14: Social for the Dec 12 refresh (CDC week 48, Johns Hopkins through Dec 11): LinkedIn data update and an X post with a Wisconsin county GIF (scripts/16_social_state_county.py; circles grow week by week, Aug 7 to Dec 11). Eric approved both. No state total on the GIF: Johns Hopkins has 2,388 Wisconsin cases vs CDC's 1,144; unexplained, check before citing JH state numbers. Dec 11 JH rows include a large batch (Grant 249, Monroe 185, Lafayette 182). Colorado whooping cough +304 in one week, likely late reports. Viz post figures still through Nov 28.
 - 2026-12-07: Weekly automated refresh set up: .github/workflows/weekly-refresh.yml runs scripts/weekly_refresh.py Saturdays 15:00 UTC; pushes and redeploys Pages only if the tie-out passes; stops and opens a GitHub issue on any failure or when CDC data reaches a new year (needs a person). Findings page not rebuilt weekly.
 - 2026-12-07: Viz post: GitHub link text now "our public GitHub repository" (Eric OK'd); re-pushed to Prismic Migration Release with data through Nov 28.
 - 2026-12-07: Eric: leave Kinch's essay as is, update only the viz post. Essay files and its Prismic draft restored to the Nov 12 version.
