@@ -177,8 +177,11 @@ One row is a reporting area (state, region, territory or US total), an MMWR
 year and week, and a disease label, with the count for that week, the running
 total for the year, and the running total for the same week of the prior year.
 
-**Where it comes from.** `https://data.cdc.gov/api/views/x9gk-5huc/rows.csv`,
-232 MB, no login.
+**Where it comes from.** `https://data.cdc.gov/api/v3/views/x9gk-5huc/export.csv`,
+about 280 MB, no login. This is CDC's newer export; the old `/api/views/x9gk-5huc/rows.csv`
+download was retired in December 2026. The export writes counts of 1,000 or more
+with a thousands comma ("1,003"); `02_fetch_cdc.py` removes those commas, for this
+file and the two vaccination files, before any script reads them.
 
 **Version and vintage.** Updated weekly; pulled November 11, 2026 (file updated
 November 11, 2026). Covers MMWR 2022 week 1 to 2026 week 44, which ends
@@ -507,7 +510,7 @@ Status: file only. The NIS-Child method report still has to be read.
 given age, by vaccine and dose, for the nation, states and some cities. Each
 row has an estimate, a 95% confidence interval and a sample size.
 
-**Where it comes from.** `https://data.cdc.gov/api/views/fhky-rtsk/rows.csv`, 13 MB.
+**Where it comes from.** `https://data.cdc.gov/api/v3/views/fhky-rtsk/export.csv`, 13 MB.
 
 **Coverage.** Children born 2011 to 2022 (single birth years and two-year
 pooled groups). Vaccines include 1+ dose MMR, DTaP (1+ to 4+ doses), polio
@@ -547,7 +550,7 @@ Status: file only. The SchoolVaxView method notes still have to be read.
 school vaccine requirement, by vaccine, plus exemption rates. Reported by the
 states to CDC.
 
-**Where it comes from.** `https://data.cdc.gov/api/views/ijqb-a7ye/rows.csv`.
+**Where it comes from.** `https://data.cdc.gov/api/v3/views/ijqb-a7ye/export.csv`.
 
 **Coverage.** School years 2009-10 to 2025-26. Vaccines: MMR, DTP/DTaP/DT,
 polio, hepatitis B, varicella. Some state-years are blank (Ohio 2010-11).
