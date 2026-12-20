@@ -14,7 +14,7 @@ fips,location_name,year,cases
 00019,"HHS District 4, Iowa",2026,18
 00019,"HHS District 5, Iowa",2026,12
 00019,"HHS District 6, Iowa",2026,26
-00019,"HHS District 7, Iowa",2026,12
+00019,"HHS District 7, Iowa",2026,13
 00019,"Western, Iowa",2025,1
 00020,"Unknown County, Kansas",2025,20
 00021,"Unknown County, Kentucky",2025,1
@@ -55,13 +55,13 @@ fips,location_name,year,cases
 00049,"Tricounty, Utah",2026,80
 00050,"Unknown County, Vermont",2025,1
 00051,"Central Region, Virginia",2025,1
-00051,"Central Region, Virginia",2026,212
+00051,"Central Region, Virginia",2026,214
 00051,"Eastern Region, Virginia",2025,1
-00051,"Eastern Region, Virginia",2026,1
+00051,"Eastern Region, Virginia",2026,2
 00051,"Northern Region, Virginia",2026,9
 00051,"Northwest Region, Virginia",2025,3
-00051,"Northwest Region, Virginia",2026,7
-00051,"Southwest Region, Virginia",2026,11
+00051,"Northwest Region, Virginia",2026,10
+00051,"Southwest Region, Virginia",2026,13
 02020,"Anchorage, Alaska",2025,3
 02122,"Kenai Peninsula, Alaska",2025,1
 04005,"Coconino, Arizona",2025,1
@@ -176,42 +176,43 @@ fips,location_name,year,cases
 17139,"Moultrie, Illinois",2026,8
 17165,"Saline, Illinois",2026,1
 17199,"Williamson, Illinois",2025,4
-18001,"Adams, Indiana",2026,68
+17199,"Williamson, Illinois",2026,1
+18001,"Adams, Indiana",2026,84
 18003,"Allen, Indiana",2025,8
-18003,"Allen, Indiana",2026,67
+18003,"Allen, Indiana",2026,76
 18019,"Clark, Indiana",2026,3
 18027,"Daviess, Indiana",2026,6
-18033,"DeKalb, Indiana",2026,11
-18039,"Elkhart, Indiana",2026,11
+18033,"DeKalb, Indiana",2026,12
+18039,"Elkhart, Indiana",2026,15
 18041,"Fayette, Indiana",2026,7
 18045,"Fountain, Indiana",2026,1
 18047,"Franklin, Indiana",2026,1
 18065,"Henry, Indiana",2026,2
-18075,"Jay, Indiana",2026,9
-18077,"Jefferson, Indiana",2026,3
+18075,"Jay, Indiana",2026,14
+18077,"Jefferson, Indiana",2026,4
 18079,"Jennings, Indiana",2026,13
 18085,"Kosciusko, Indiana",2026,5
-18087,"LaGrange, Indiana",2026,86
+18087,"LaGrange, Indiana",2026,96
 18089,"Lake, Indiana",2025,2
 18095,"Madison, Indiana",2026,1
 18103,"Miami, Indiana",2026,10
 18107,"Montgomery, Indiana",2026,1
 18113,"Noble, Indiana",2026,3
-18115,"Ohio, Indiana",2026,2
-18121,"Parke, Indiana",2026,39
+18115,"Ohio, Indiana",2026,3
+18121,"Parke, Indiana",2026,51
 18127,"Porter, Indiana",2026,1
 18133,"Putnam, Indiana",2025,1
 18133,"Putnam, Indiana",2026,1
 18135,"Randolph, Indiana",2026,4
-18137,"Ripley, Indiana",2026,3
+18137,"Ripley, Indiana",2026,2
 18143,"Scott, Indiana",2026,1
 18149,"Starke, Indiana",2026,1
 18151,"Steuben, Indiana",2026,5
-18155,"Switzerland, Indiana",2026,10
+18155,"Switzerland, Indiana",2026,16
 18169,"Wabash, Indiana",2026,1
-18175,"Washington, Indiana",2026,3
-18177,"Wayne, Indiana",2026,32
-18183,"Whitley, Indiana",2026,1
+18175,"Washington, Indiana",2026,10
+18177,"Wayne, Indiana",2026,40
+18183,"Whitley, Indiana",2026,2
 20041,"Dickinson, Kansas",2026,10
 20069,"Gray, Kansas",2025,29
 20081,"Haskell, Kansas",2025,19
@@ -220,11 +221,12 @@ fips,location_name,year,cases
 20145,"Pawnee, Kansas",2025,7
 20189,"Stevens, Kansas",2025,10
 21003,"Allen, Kentucky",2026,2
-21009,"Barren, Kentucky",2026,5
-21011,"Bath, Kentucky",2026,41
+21009,"Barren, Kentucky",2026,6
+21011,"Bath, Kentucky",2026,44
 21033,"Caldwell, Kentucky",2026,7
 21041,"Carroll, Kentucky",2026,5
-21047,"Christian, Kentucky",2026,83
+21047,"Christian, Kentucky",2026,89
+21057,"Cumberland, Kentucky",2026,3
 21067,"Fayette, Kentucky",2025,6
 21073,"Franklin, Kentucky",2025,1
 21101,"Henderson, Kentucky",2026,1
@@ -232,11 +234,11 @@ fips,location_name,year,cases
 21113,"Jessamine, Kentucky",2026,4
 21125,"Laurel, Kentucky",2026,56
 21135,"Lewis, Kentucky",2026,2
-21141,"Logan, Kentucky",2026,28
-21181,"Nicholas, Kentucky",2026,8
+21141,"Logan, Kentucky",2026,29
+21181,"Nicholas, Kentucky",2026,10
 21187,"Owen, Kentucky",2026,2
 21219,"Todd, Kentucky",2025,1
-21219,"Todd, Kentucky",2026,11
+21219,"Todd, Kentucky",2026,12
 21221,"Trigg, Kentucky",2026,42
 21223,"Trimble, Kentucky",2026,1
 21229,"Washington, Kentucky",2026,5
@@ -256,17 +258,18 @@ fips,location_name,year,cases
 24510,"Baltimore City, Maryland",2026,3
 25025,"Greater Boston, Massachusetts",2026,1
 26005,"Allegan, Michigan",2025,1
-26021,"Berrien, Michigan",2026,2
+26021,"Berrien, Michigan",2026,3
+26023,"Branch, Michigan",2026,5
 26025,"Calhoun, Michigan",2026,3
 26041,"Delta, Michigan",2026,5
 26055,"Grand Traverse, Michigan",2025,4
-26059,"Hillsdale, Michigan",2026,8
+26059,"Hillsdale, Michigan",2026,10
 26065,"Ingham, Michigan",2025,1
 26081,"Kent, Michigan",2025,4
 26099,"Macomb, Michigan",2025,2
 26099,"Macomb, Michigan",2026,2
 26103,"Marquette, Michigan",2025,2
-26107,"Mecosta, Michigan",2026,3
+26107,"Mecosta, Michigan",2026,6
 26113,"Missaukee, Michigan",2026,1
 26115,"Monroe, Michigan",2026,1
 26117,"Montcalm, Michigan",2025,4
@@ -275,29 +278,30 @@ fips,location_name,year,cases
 26133,"Osceola, Michigan",2025,7
 26133,"Osceola, Michigan",2026,1
 26139,"Ottawa, Michigan",2026,4
-26149,"St. Joseph, Michigan",2026,13
+26149,"St. Joseph, Michigan",2026,25
 26151,"Sanilac, Michigan",2026,3
 26157,"Tuscola, Michigan",2026,1
+26159,"Van Buren, Michigan",2026,2
 26161,"Washtenaw, Michigan",2026,7
 27003,"Anoka, Minnesota",2026,6
 27029,"Clearwater, Minnesota",2026,1
 27035,"Crow Wing, Minnesota",2026,7
 27037,"Dakota, Minnesota",2025,1
-27037,"Dakota, Minnesota",2026,1
+27037,"Dakota, Minnesota",2026,2
 27045,"Fillmore, Minnesota",2026,6
 27053,"Hennepin, Minnesota",2025,2
 27053,"Hennepin, Minnesota",2026,4
-27065,"Kanabec, Minnesota",2026,2
+27065,"Kanabec, Minnesota",2026,5
 27069,"Kittson, Minnesota",2026,1
-27095,"Mille Lacs, Minnesota",2026,2
-27097,"Morrison, Minnesota",2026,4
+27095,"Mille Lacs, Minnesota",2026,6
+27097,"Morrison, Minnesota",2026,10
 27109,"Olmsted, Minnesota",2025,1
 27119,"Polk, Minnesota",2026,2
 27123,"Ramsey, Minnesota",2026,4
 27139,"Scott, Minnesota",2026,2
-27153,"Todd, Minnesota",2026,259
+27153,"Todd, Minnesota",2026,266
 27163,"Washington, Minnesota",2025,1
-27169,"Winona, Minnesota",2026,5
+27169,"Winona, Minnesota",2026,4
 27171,"Wright, Minnesota",2026,3
 29001,"Adair, Missouri",2026,2
 29015,"Benton, Missouri",2026,7
@@ -305,14 +309,16 @@ fips,location_name,year,cases
 29039,"Cedar, Missouri",2025,5
 29043,"Christian, Missouri",2026,1
 29071,"Franklin, Missouri",2026,1
-29077,"Greene, Missouri",2026,3
+29077,"Greene, Missouri",2026,4
+29081,"Harrison, Missouri",2026,3
 29095,"Jackson, Missouri",2026,1
-29111,"Lewis, Missouri",2026,6
-29121,"Macon, Missouri",2026,3
+29097,"Jasper, Missouri",2026,1
+29111,"Lewis, Missouri",2026,9
+29121,"Macon, Missouri",2026,4
 29143,"New Madrid, Missouri",2025,1
 29159,"Pettis, Missouri",2026,1
 29189,"St. Louis, Missouri",2026,1
-29197,"Schuyler, Missouri",2026,2
+29197,"Schuyler, Missouri",2026,7
 29213,"Taney, Missouri",2025,1
 29215,"Texas, Missouri",2026,2
 29225,"Webster, Missouri",2026,3
@@ -322,7 +328,7 @@ fips,location_name,year,cases
 30027,"Fergus, Montana",2026,1
 30029,"Flathead, Montana",2025,2
 30031,"Gallatin, Montana",2025,23
-30037,"Golden Valley, Montana",2026,3
+30037,"Golden Valley, Montana",2026,4
 30041,"Hill, Montana",2025,4
 30049,"Lewis and Clark, Montana",2025,2
 30049,"Lewis and Clark, Montana",2026,5
@@ -350,26 +356,26 @@ fips,location_name,year,cases
 35043,"Sandoval, New Mexico",2025,6
 35045,"San Juan, New Mexico",2025,1
 35049,"Santa Fe, New Mexico",2025,5
-36003,"Allegany, New York",2026,6
+36003,"Allegany, New York",2026,7
 36009,"Cattaraugus, New York",2026,6
 36011,"Cayuga, New York",2026,7
 36013,"Chautauqua, New York",2026,12
 36015,"Chemung, New York",2026,1
 36017,"Chenango, New York",2026,3
 36023,"Cortland, New York",2026,5
-36029,"Erie, New York",2026,2
+36029,"Erie, New York",2026,4
 36031,"Essex, New York",2026,1
 36043,"Herkimer, New York",2026,2
 36045,"Jefferson, New York",2026,2
 36049,"Lewis, New York",2026,16
 36053,"Madison, New York",2026,10
-36057,"Montgomery, New York",2026,11
+36057,"Montgomery, New York",2026,12
 36059,"Nassau, New York",2026,2
 36061,"New York City, New York",2025,20
 36061,"New York City, New York",2026,8
 36065,"Oneida, New York",2026,2
 36069,"Ontario, New York",2025,1
-36069,"Ontario, New York",2026,7
+36069,"Ontario, New York",2026,25
 36071,"Orange, New York",2025,4
 36075,"Oswego, New York",2026,23
 36077,"Otsego, New York",2026,36
@@ -378,12 +384,12 @@ fips,location_name,year,cases
 36087,"Rockland, New York",2026,4
 36089,"St. Lawrence, New York",2026,6
 36097,"Schuyler, New York",2026,2
-36099,"Seneca, New York",2026,160
-36101,"Steuben, New York",2026,23
+36099,"Seneca, New York",2026,195
+36101,"Steuben, New York",2026,37
 36103,"Suffolk, New York",2025,1
 36107,"Tioga, New York",2026,1
 36117,"Wayne, New York",2026,10
-36123,"Yates, New York",2026,5
+36123,"Yates, New York",2026,18
 37021,"Buncombe, North Carolina",2026,7
 37023,"Burke, North Carolina",2026,1
 37025,"Cabarrus, North Carolina",2026,2
@@ -412,51 +418,55 @@ fips,location_name,year,cases
 39003,"Allen, Ohio",2026,1
 39005,"Ashland, Ohio",2026,16
 39007,"Ashtabula, Ohio",2025,16
-39007,"Ashtabula, Ohio",2026,66
-39031,"Coshocton, Ohio",2026,9
+39007,"Ashtabula, Ohio",2026,78
+39031,"Coshocton, Ohio",2026,10
 39035,"Cuyahoga, Ohio",2025,2
 39035,"Cuyahoga, Ohio",2026,3
 39039,"Defiance, Ohio",2025,1
 39039,"Defiance, Ohio",2026,2
 39049,"Franklin, Ohio",2025,7
 39049,"Franklin, Ohio",2026,8
-39053,"Gallia, Ohio",2026,38
-39055,"Geauga, Ohio",2026,77
+39053,"Gallia, Ohio",2026,39
+39055,"Geauga, Ohio",2026,78
 39063,"Hancock, Ohio",2026,1
+39065,"Hardin, Ohio",2026,1
 39067,"Harrison, Ohio",2026,18
 39075,"Holmes, Ohio",2025,1
-39075,"Holmes, Ohio",2026,16
+39075,"Holmes, Ohio",2026,18
 39079,"Jackson, Ohio",2026,2
 39083,"Knox, Ohio",2025,14
 39083,"Knox, Ohio",2026,5
+39091,"Logan, Ohio",2026,1
 39099,"Mahoning, Ohio",2026,2
-39103,"Medina, Ohio",2026,54
+39103,"Medina, Ohio",2026,74
 39105,"Meigs, Ohio",2026,4
-39107,"Mercer, Ohio",2026,11
+39107,"Mercer, Ohio",2026,16
 39111,"Monroe, Ohio",2026,1
 39115,"Morgan, Ohio",2026,3
 39117,"Morrow, Ohio",2026,13
 39119,"Muskingum, Ohio",2025,3
+39121,"Noble, Ohio",2026,1
 39123,"Ottawa, Ohio",2026,1
 39125,"Paulding, Ohio",2026,1
 39131,"Pike, Ohio",2026,28
 39133,"Portage, Ohio",2026,1
 39137,"Putnam, Ohio",2026,1
+39139,"Richland, Ohio",2026,1
 39151,"Stark, Ohio",2026,1
-39155,"Trumbull, Ohio",2026,21
+39155,"Trumbull, Ohio",2026,22
 39157,"Tuscarawas, Ohio",2026,15
 39161,"Van Wert, Ohio",2026,4
 39163,"Vinton, Ohio",2026,1
-39169,"Wayne, Ohio",2026,67
+39169,"Wayne, Ohio",2026,87
 39171,"Williams, Ohio",2026,1
 39173,"Wood, Ohio",2026,1
 41005,"Clackamas, Oregon",2026,2
 41043,"Linn, Oregon",2026,2
 41051,"Multnomah, Oregon",2025,1
-42001,"Adams, Pennsylvania",2026,1
+42001,"Adams, Pennsylvania",2026,3
 42003,"Allegheny, Pennsylvania",2026,2
 42005,"Armstrong, Pennsylvania",2026,6
-42009,"Bedford, Pennsylvania",2026,2
+42009,"Bedford, Pennsylvania",2026,3
 42011,"Berks, Pennsylvania",2026,11
 42013,"Blair, Pennsylvania",2026,12
 42015,"Bradford, Pennsylvania",2026,1
@@ -464,31 +474,31 @@ fips,location_name,year,cases
 42017,"Bucks, Pennsylvania",2026,1
 42019,"Butler, Pennsylvania",2026,5
 42021,"Cambria, Pennsylvania",2026,6
-42027,"Centre, Pennsylvania",2026,61
-42029,"Chester, Pennsylvania",2026,115
+42027,"Centre, Pennsylvania",2026,69
+42029,"Chester, Pennsylvania",2026,128
 42031,"Clarion, Pennsylvania",2026,27
 42033,"Clearfield, Pennsylvania",2026,51
-42035,"Clinton, Pennsylvania",2026,73
+42035,"Clinton, Pennsylvania",2026,76
 42037,"Columbia, Pennsylvania",2026,5
 42039,"Crawford, Pennsylvania",2026,20
 42041,"Cumberland, Pennsylvania",2025,2
 42041,"Cumberland, Pennsylvania",2026,3
-42043,"Dauphin, Pennsylvania",2026,36
+42043,"Dauphin, Pennsylvania",2026,37
 42047,"Elk, Pennsylvania",2026,10
 42049,"Erie, Pennsylvania",2025,8
 42055,"Franklin, Pennsylvania",2026,18
 42061,"Huntingdon, Pennsylvania",2026,9
-42063,"Indiana, Pennsylvania",2026,77
-42065,"Jefferson, Pennsylvania",2026,123
-42067,"Juniata, Pennsylvania",2026,37
+42063,"Indiana, Pennsylvania",2026,80
+42065,"Jefferson, Pennsylvania",2026,127
+42067,"Juniata, Pennsylvania",2026,42
 42071,"Lancaster, Pennsylvania",2025,1
-42071,"Lancaster, Pennsylvania",2026,666
+42071,"Lancaster, Pennsylvania",2026,700
 42075,"Lebanon, Pennsylvania",2026,24
 42077,"Lehigh, Pennsylvania",2026,2
-42081,"Lycoming, Pennsylvania",2026,17
+42081,"Lycoming, Pennsylvania",2026,19
 42083,"McKean, Pennsylvania",2026,19
 42085,"Mercer, Pennsylvania",2026,36
-42087,"Mifflin, Pennsylvania",2026,216
+42087,"Mifflin, Pennsylvania",2026,217
 42091,"Montgomery, Pennsylvania",2025,1
 42091,"Montgomery, Pennsylvania",2026,3
 42093,"Montour, Pennsylvania",2026,5
@@ -504,7 +514,7 @@ fips,location_name,year,cases
 42123,"Warren, Pennsylvania",2026,23
 42125,"Washington, Pennsylvania",2026,1
 42129,"Westmoreland, Pennsylvania",2026,2
-42133,"York, Pennsylvania",2026,47
+42133,"York, Pennsylvania",2026,49
 44007,"Providence, Rhode Island",2025,1
 44007,"Providence, Rhode Island",2026,2
 45013,"Beaufort, South Carolina",2026,1
@@ -619,47 +629,48 @@ fips,location_name,year,cases
 53073,"Whatcom, Washington",2025,2
 54001,"Barbour, West Virginia",2026,1
 54027,"Hampshire, West Virginia",2026,4
-55005,"Barron, Wisconsin",2026,22
+55005,"Barron, Wisconsin",2026,38
 55011,"Buffalo, Wisconsin",2026,2
-55013,"Burnett, Wisconsin",2026,2
-55017,"Chippewa, Wisconsin",2026,57
-55019,"Clark, Wisconsin",2026,62
-55021,"Columbia, Wisconsin",2026,135
-55023,"Crawford, Wisconsin",2026,21
+55013,"Burnett, Wisconsin",2026,8
+55017,"Chippewa, Wisconsin",2026,58
+55019,"Clark, Wisconsin",2026,69
+55021,"Columbia, Wisconsin",2026,134
+55023,"Crawford, Wisconsin",2026,22
 55025,"Dane, Wisconsin",2026,1
 55033,"Dunn, Wisconsin",2026,8
-55035,"Eau Claire, Wisconsin",2026,19
+55035,"Eau Claire, Wisconsin",2026,32
 55043,"Grant, Wisconsin",2026,503
-55047,"Green Lake, Wisconsin",2026,82
+55047,"Green Lake, Wisconsin",2026,104
 55049,"Iowa, Wisconsin",2026,100
-55053,"Jackson, Wisconsin",2026,198
+55053,"Jackson, Wisconsin",2026,213
 55055,"Jefferson, Wisconsin",2026,1
 55065,"Lafayette, Wisconsin",2026,457
 55067,"Langlade, Wisconsin",2026,11
-55073,"Marathon, Wisconsin",2026,13
-55077,"Marquette, Wisconsin",2026,103
-55081,"Monroe, Wisconsin",2026,261
+55073,"Marathon, Wisconsin",2026,19
+55077,"Marquette, Wisconsin",2026,115
+55081,"Monroe, Wisconsin",2026,449
 55083,"Oconto, Wisconsin",2025,36
-55091,"Pepin, Wisconsin",2026,18
+55091,"Pepin, Wisconsin",2026,29
 55097,"Portage, Wisconsin",2026,3
 55099,"Price, Wisconsin",2026,31
-55103,"Richland, Wisconsin",2026,1
+55103,"Richland, Wisconsin",2026,2
 55105,"Rock, Wisconsin",2026,5
-55109,"St. Croix, Wisconsin",2026,45
+55109,"St. Croix, Wisconsin",2026,56
 55111,"Sauk, Wisconsin",2026,17
-55115,"Shawano, Wisconsin",2026,26
-55119,"Taylor, Wisconsin",2026,24
+55115,"Shawano, Wisconsin",2026,34
+55119,"Taylor, Wisconsin",2026,27
 55121,"Trempealeau, Wisconsin",2026,6
-55123,"Vernon, Wisconsin",2026,59
-55129,"Washburn, Wisconsin",2026,1
+55123,"Vernon, Wisconsin",2026,61
+55129,"Washburn, Wisconsin",2026,12
 55133,"Waukesha, Wisconsin",2026,1
-55135,"Waupaca, Wisconsin",2026,89
+55135,"Waupaca, Wisconsin",2026,91
 55137,"Waushara, Wisconsin",2026,1
-55141,"Wood, Wisconsin",2026,3
+55141,"Wood, Wisconsin",2026,5
 56007,"Carbon, Wyoming",2025,7
 56013,"Fremont, Wyoming",2025,5
 56013,"Fremont, Wyoming",2026,1
 56025,"Natrona, Wyoming",2025,1
 56027,"Niobrara, Wyoming",2025,1
 56029,"Park, Wyoming",2025,1
-56039,"Teton, Wyoming",2026,5
+56039,"Teton, Wyoming",2026,1
+56045,"Weston, Wyoming",2026,46
