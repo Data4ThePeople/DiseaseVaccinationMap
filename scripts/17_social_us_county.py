@@ -3,7 +3,8 @@
 The national version of 16_social_state_county.py. Same colors as the map's state drill-down (viz/template.html), the county shading lightened toward white:
 counties shaded by each state's latest county kindergarten MMR figure, dark red circles for confirmed measles cases
 (Johns Hopkins), by report date, from January 1 through one Friday a frame. Health districts and regions listed in
-data/regions.json are drawn at the middle of their counties, as on the map; rows for an unknown county are counted
+data/regions.json are drawn at the middle of their counties with a dashed ring, as on the map, and labeled with
+their state; rows for an unknown county are counted
 but not drawn (the number is printed). No national total is drawn: Johns Hopkins and CDC totals differ.
 White background and Inter (CHARTS.md). Frames are SVG screenshotted with headless Chrome.
 
@@ -87,7 +88,7 @@ for st, sh in D["shapes"].items():
     counties += f'<path d="{sh["d"]}" fill="none" stroke="{MUTED}" stroke-width="{0.9 / k:.3f}"/>'
 counties += "</g>"
 
-ly = MY + MH + 40
+ly = MY + MH + 20
 legend = f'<text x="60" y="{ly}" font-size="21" font-weight="600" fill="{TEXT}">Measles cases</text>'
 cx = 60
 for n in (10, 100, 500):
@@ -95,6 +96,10 @@ for n in (10, 100, 500):
     legend += (f'<circle cx="{cx + r}" cy="{ly + 36}" r="{r}" fill="{CASE_DOT}" fill-opacity=".85" stroke="#fff" stroke-width="1"/>'
                f'<text x="{cx + 2 * r + 8}" y="{ly + 43}" font-size="20" fill="{MUTED}">{n}</text>')
     cx += 2 * r + 60
+# a health district or region: the live map's dashed ring, dark here so it reads on white
+REGION_RING = f'stroke="{TEXT}" stroke-width="1.6" stroke-dasharray="4 3"'
+legend += (f'<circle cx="{60 + R(100)}" cy="{ly + 88}" r="{R(100)}" fill="{CASE_DOT}" fill-opacity=".8" {REGION_RING}/>'
+           f'<text x="{60 + 2 * R(100) + 10}" y="{ly + 95}" font-size="20" fill="{MUTED}">Dashed: a health district or region of several counties, drawn at their middle</text>')
 legend += f'<text x="440" y="{ly}" font-size="21" font-weight="600" fill="{TEXT}">County kindergartners with 2 MMR doses, latest school year</text>'
 cx = 440
 for _, c, lab in STEPS + [(None, NOFIG, "no figure")]:
@@ -104,8 +109,8 @@ for _, c, lab in STEPS + [(None, NOFIG, "no figure")]:
     cx += 30 + len(lab) * 10.5 + 26
 
 head = (f'<text x="60" y="84" font-size="46" font-weight="700" fill="{TEXT}">Measles cases by county, {year}</text>'
-        f'<text x="60" y="128" font-size="25" fill="{MUTED}">Confirmed cases since January 1, by report date. Health districts</text>'
-        f'<text x="60" y="160" font-size="25" fill="{MUTED}">are drawn at the middle of their counties.</text>')
+        f'<text x="60" y="128" font-size="25" fill="{MUTED}">Confirmed cases since January 1, by report date. Where a state</text>'
+        f'<text x="60" y="160" font-size="25" fill="{MUTED}">reports by health district or region, the circle is dashed.</text>')
 foot = (f'<text x="60" y="{H - 52}" font-size="20" fill="{MUTED}">Source: Johns Hopkins University (measles cases and county vaccination). Cases are provisional.</text>'
         f'<text x="60" y="{H - 24}" font-size="20" font-weight="600" fill="{TEXT}">Data 4 The People</text>')
 fonts = "".join(f'@font-face{{font-family:Inter;src:url("{(FONTS / f"Inter-{s}.ttf").as_uri()}");font-weight:{w}}}'
@@ -115,9 +120,15 @@ ST_NAME = {s["k"]: s["n"] for s in D["states"]}
 
 
 def label(key):
+    """county labels end in the state ("Grant County, WI"); a region gets its state too, never its name alone"""
     if key.startswith("R:"):
-        return NAME[key]
-    return f"{NAME[key].split(', ')[0]} County, {ST_OF[key]}"
+        reg = REGIONS[key[2:]]
+        if reg["label"].endswith(" Health Planning Region"):   # Virginia's five regions
+            return f'{reg["label"].replace(" Health Planning Region", "")} health region, {reg["st"]}'   # not "Northwest Virginia"
+        return f'{reg["label"]}, {reg["st"]}'
+    st, name = ST_OF[key], NAME[key].split(", ")[0]
+    unit = {"LA": " Parish", "AK": ""}.get(st, "" if name.endswith("city") else " County")
+    return f"{name}{unit}, {st}"
 
 
 def frame(through):
@@ -126,7 +137,9 @@ def frame(through):
     g = ""
     for n, key in cases:   # largest first, so small circles sit on top
         x, y = P(*XY[key])
-        g += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{R(n):.1f}" fill="{CASE_DOT}" fill-opacity=".8" stroke="#fff" stroke-width="1"/>'
+        multi = key.startswith("R:") and len(REGIONS[key[2:]]["fips"]) > 1   # a one-county region is drawn as a county
+        ring = REGION_RING if multi else 'stroke="#fff" stroke-width="1"'
+        g += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{R(n):.1f}" fill="{CASE_DOT}" fill-opacity=".8" {ring}/>'
     for n, key in cases[:3]:
         if n < 50:
             continue
