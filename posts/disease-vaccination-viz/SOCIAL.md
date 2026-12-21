@@ -58,6 +58,48 @@ https://www.data4thepeople.com/p/disease-vaccination-viz
 ```
 
 
+## National county GIF, December 21, 2026
+
+Attach on every platform: `social/us-county-measles-2026.gif` (U.S. county measles cases adding up week by week, Jan. 2 to Dec. 18, Johns Hopkins; no national total shown, since it differs from CDC's). Still: `social/us-county-measles-2026.png`. Rebuild with `.venv/bin/python scripts/17_social_us_county.py`.
+
+Every number is in the post: 610 and 700 (Johns Hopkins, through Dec. 18), 7,496 (CDC, through Dec. 12).
+
+### X (251 of 280 characters, link counted as 23)
+
+```
+Measles in 2026, county by county. In the first half of the year, the largest outbreaks were in South Carolina and Utah. Since September, they have been in Wisconsin and Pennsylvania.
+
+See your state and county on our free map:
+```
+Then the link on its own line: `https://www.data4thepeople.com/p/disease-vaccination-viz`
+
+### Bluesky (272 of 300 characters, full URL counted)
+
+```
+Measles in 2026, county by county. The largest early outbreaks were in South Carolina and Utah. Since September, they have been in Wisconsin and Pennsylvania. Lancaster County, Pa., now has 700 cases.
+
+Our free map:
+```
+Then the link on its own line: `https://www.data4thepeople.com/p/disease-vaccination-viz`
+
+### LinkedIn (831 characters)
+
+```
+Measles in 2026 has hit different parts of the country at different times. Watch it county by county.
+
+In the first half of the year, the largest outbreaks were in South Carolina and Utah. Spartanburg County, South Carolina, reached 610 cases by June.
+
+Since September, the largest have been in Wisconsin and Pennsylvania. Lancaster County, Pennsylvania, now has 700 cases, the most of any county in the Johns Hopkins measles tracker.
+
+Through December 12, states reported 7,496 measles cases to CDC this year, the most in any year since 1991. The 2026 counts are provisional, and final counts are usually higher.
+
+The animation uses Johns Hopkins county counts, which come from different reports than CDC's, so the totals differ.
+
+See your state and county on the free map: https://www.data4thepeople.com/p/disease-vaccination-viz
+```
+
+Optional first comment: the standard one, same as under the December 7 update below.
+
 ## X: Wisconsin county GIF, December 14, 2026 (265 of 280 characters, link counted as 23)
 
 ```

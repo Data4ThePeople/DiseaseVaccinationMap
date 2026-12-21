@@ -38,6 +38,7 @@ None.
 - **PAHO decision on U.S. measles elimination** (expected the week of November 16, 2026). When it comes, update the PAHO sentence in Mike's essay.
 
 ## Log
+- 2026-12-21: National county measles GIF (scripts/17_social_us_county.py; Jan 2 to Dec 18, Johns Hopkins, county shading lightened, no national total; 118 unknown-county cases not drawn). X, Bluesky and LinkedIn drafts in SOCIAL.md, numbers limited to those in the post.
 - 2026-12-21: Viz hero rebuilt in the new design (white, kicker/headline/subline/brand per PROCESS.md 2d; no numbers, so it no longer needs weekly rebuilds); map keeps the live map's status colors. scripts/hero_disease-vaccination-viz.py replaces 13_hero.py. Alt text rewritten. Re-pushed to Prismic Migration Release.
 - 2026-12-21: Viz post figures updated to the Dec 20 refresh (CDC through Dec 12, Johns Hopkins through Dec 18): 7,496 cases, 2.19 per 100k, 270% over 2025, 18 states above 1 (Maryland now joins New York among 95%+ states), Wisconsin 24.44; updated date, iframe v=20261221a, hero rebuilt. Re-pushed to Prismic Migration Release. Kinch essay not touched.
 - 2026-12-20: Dec 19 refresh failed: CDC retired /api/views/<id>/rows.csv (HTTP 410). Fetch now uses /api/v3/views/<id>/export.csv and strips its thousands commas (they would have silently blanked counts of 1,000+). Re-run passed: CDC week 49 (through Dec 12), Johns Hopkins through Dec 18. 2026 measles 6,815 -> 7,496. Issue #4 closed.
