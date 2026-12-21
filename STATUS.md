@@ -17,7 +17,7 @@ Since: 2026-11-12
 | 2a | Draft with brackets resolved | 2026-11-11 | Purpose by Liam, toned down with Eric |
 | 2b | Eric's edit, Claude's look-over | 2026-11-11 | 6 look-over items accepted |
 | 2c | Slice markup | 2026-11-11 | 91 blocks; embed 1440px, ?v=20261111c |
-| 2d | Hero 1680x1080 + alt text | 2026-11-11 | simplified 2026 measles map, scripts/13_hero.py |
+| 2d | Hero 1680x1080 + alt text | 2026-11-11 | simplified 2026 measles map; light redesign Dec 21, scripts/hero_disease-vaccination-viz.py |
 | 2e | SEO | 2026-11-11 | dataset schema, 8 keywords, 12 FAQ entries |
 | 2f | Pushed to Prismic (draft) | 2026-11-12 | both posts; Liam avUARxEAAC4AX6y7, Mike avUTphEAACcAX8fh |
 | 2g | Mailchimp teaser | 2026-11-12 | one email for both, in Eric's voice |
@@ -38,6 +38,7 @@ None.
 - **PAHO decision on U.S. measles elimination** (expected the week of November 16, 2026). When it comes, update the PAHO sentence in Mike's essay.
 
 ## Log
+- 2026-12-21: Viz hero rebuilt in the new design (white, kicker/headline/subline/brand per PROCESS.md 2d; no numbers, so it no longer needs weekly rebuilds); map keeps the live map's status colors. scripts/hero_disease-vaccination-viz.py replaces 13_hero.py. Alt text rewritten. Re-pushed to Prismic Migration Release.
 - 2026-12-21: Viz post figures updated to the Dec 20 refresh (CDC through Dec 12, Johns Hopkins through Dec 18): 7,496 cases, 2.19 per 100k, 270% over 2025, 18 states above 1 (Maryland now joins New York among 95%+ states), Wisconsin 24.44; updated date, iframe v=20261221a, hero rebuilt. Re-pushed to Prismic Migration Release. Kinch essay not touched.
 - 2026-12-20: Dec 19 refresh failed: CDC retired /api/views/<id>/rows.csv (HTTP 410). Fetch now uses /api/v3/views/<id>/export.csv and strips its thousands commas (they would have silently blanked counts of 1,000+). Re-run passed: CDC week 49 (through Dec 12), Johns Hopkins through Dec 18. 2026 measles 6,815 -> 7,496. Issue #4 closed.
 - 2026-12-14: Social for the Dec 12 refresh (CDC week 48, Johns Hopkins through Dec 11): LinkedIn data update and an X post with a Wisconsin county GIF (scripts/16_social_state_county.py; circles grow week by week, Aug 7 to Dec 11). Eric approved both. No state total on the GIF: Johns Hopkins has 2,388 Wisconsin cases vs CDC's 1,144; unexplained, check before citing JH state numbers. Dec 11 JH rows include a large batch (Grant 249, Monroe 185, Lafayette 182). Colorado whooping cough +304 in one week, likely late reports. Viz post figures still through Nov 28.
