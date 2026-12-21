@@ -70,25 +70,25 @@ Animated map of U.S. counties showing confirmed measles cases in 2026, week by w
 
 Every number is in the post: 610 and 700 (Johns Hopkins, through Dec. 18), 7,496 (CDC, through Dec. 12).
 
-### X (251 of 280 characters, link counted as 23)
+### X (253 of 280 characters, link counted as 23)
 
 ```
-Measles in 2026, county by county. In the first half of the year, the largest outbreaks were in South Carolina and Utah. Since September, they have been in Wisconsin and Pennsylvania.
+Measles in 2026, county by county. Early in the year, the largest outbreaks were in South Carolina and Utah. Since September, they have been in Wisconsin and Pennsylvania.
 
-See your state and county on our free map:
-```
-Then the link on its own line: `https://www.data4thepeople.com/p/disease-vaccination-viz`
-
-### Bluesky (272 of 300 characters, full URL counted)
-
-```
-Measles in 2026, county by county. The largest early outbreaks were in South Carolina and Utah. Since September, they have been in Wisconsin and Pennsylvania. Lancaster County, Pa., now has 700 cases.
-
-Our free map:
+Our data and code are public, so you can check our work:
 ```
 Then the link on its own line: `https://www.data4thepeople.com/p/disease-vaccination-viz`
 
-### LinkedIn (831 characters)
+### Bluesky (277 of 300 characters, full URL counted)
+
+```
+Measles in 2026, county by county. Early on, the largest outbreaks were in South Carolina and Utah. Since September, they have been in Wisconsin and Pennsylvania.
+
+Our data and code are public, so you can check our work:
+```
+Then the link on its own line: `https://www.data4thepeople.com/p/disease-vaccination-viz`
+
+### LinkedIn (936 characters)
 
 ```
 Measles in 2026 has hit different parts of the country at different times. Watch it county by county.
@@ -100,6 +100,8 @@ Since September, the largest have been in Wisconsin and Pennsylvania. Lancaster 
 Through December 12, states reported 7,496 measles cases to CDC this year, the most in any year since 1991. The 2026 counts are provisional, and final counts are usually higher.
 
 The animation uses Johns Hopkins county counts, which come from different reports than CDC's, so the totals differ.
+
+Every number comes from CDC and Johns Hopkins. The code and data are public, so you can check our work.
 
 See your state and county on the free map: https://www.data4thepeople.com/p/disease-vaccination-viz
 ```
