@@ -62,10 +62,10 @@ https://www.data4thepeople.com/p/disease-vaccination-viz
 
 Attach on every platform: `social/us-county-measles-2026.gif` (U.S. county measles cases adding up week by week, Jan. 2 to Dec. 18, Johns Hopkins; no national total shown, since it differs from CDC's). Still: `social/us-county-measles-2026.png`. Rebuild with `.venv/bin/python scripts/17_social_us_county.py`.
 
-Alt text for the GIF (542 characters):
+Alt text for the GIF (469 characters):
 
 ```
-Animated map of U.S. counties showing confirmed measles cases in 2026, week by week from January 2 to December 18. Dark red circles grow with each county's case count. Early in the year the largest circles are in South Carolina and Utah; from September on, circles grow across Wisconsin and Pennsylvania. By the last frame, Lancaster County, Pennsylvania, has 700 cases, Spartanburg County, South Carolina, 610, and Grant County, Wisconsin, 503. Counties are shaded by kindergarten measles vaccination rates. Source: Johns Hopkins University.
+Animated map of U.S. counties showing confirmed measles cases in 2026, week by week from January 2 to December 18. Dark red circles grow with each county's case count. The largest early circles are in South Carolina and Utah; from September on, circles grow across Wisconsin and Pennsylvania. By the last frame, Lancaster County, Pennsylvania, has 700 cases and Spartanburg County, South Carolina, has 610. Counties are shaded by kindergarten measles vaccination rates.
 ```
 
 Every number is in the post: 610 and 700 (Johns Hopkins, through Dec. 18), 7,496 (CDC, through Dec. 12).
