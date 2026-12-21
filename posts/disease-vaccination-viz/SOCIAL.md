@@ -108,42 +108,6 @@ See your state and county on the free map: https://www.data4thepeople.com/p/dise
 
 Optional first comment: the standard one, same as under the December 7 update below.
 
-## X: Wisconsin county GIF, December 14, 2026 (265 of 280 characters, link counted as 23)
-
-```
-Wisconsin's 2026 measles cases, county by county. All but 2 were reported since mid-August. Grant County has 503 confirmed cases and Lafayette County has 457, in Johns Hopkins data through Dec. 11.
-
-See your state and county on our free map:
-```
-Then the link on its own line: `https://www.data4thepeople.com/p/disease-vaccination-viz`
-Attach: `social/wi-county-measles-2026.gif`
-
-## LinkedIn: data update, December 14, 2026
-
-Post (977 characters):
-
-```
-We refreshed our measles map with one more week of data.
-
-On Nov. 28, states had reported 6,267 measles cases to CDC in 2026. Through Dec. 5, the count is 6,815. That is 236% more than in all of 2025 and the most in any year since 1991.
-
-What changed:
-
-Wisconsin added 226 cases, more than any other state. Its rate rose from 15.37 to 19.15 cases per 100,000 residents, still the highest of any state. Utah (15.09) and Pennsylvania (13.77) are next.
-
-Kansas passed 1 case per 100,000 residents, so 16 states are now above that level.
-
-In the Johns Hopkins county tracker, three Wisconsin counties grew the most in the past week: Lafayette County (175 to 457 cases), Grant County (251 to 503) and Monroe County (76 to 261). Lancaster County, Pennsylvania, still has the most 2026 cases of any county (666).
-
-The 2026 counts are provisional, and final counts are usually higher.
-
-See your state and county on the free map: https://www.data4thepeople.com/p/disease-vaccination-viz
-```
-
-Attach: `social/wi-county-measles-2026.gif` (Wisconsin county measles cases adding up week by week, Aug. 7 to Dec. 11, Johns Hopkins; no state total shown, since it differs from CDC's). Still: `social/wi-county-measles-2026.png`. Rebuild with `.venv/bin/python scripts/16_social_state_county.py WI 2026-08-07`.
-
-Optional first comment: same as the December 7 update below.
-
 ## LinkedIn: data update, December 7, 2026
 
 Post (835 characters):
